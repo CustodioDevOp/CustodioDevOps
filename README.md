@@ -505,7 +505,7 @@ Here are some ideas to get you started:
   
   
 -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-Credit: [SumanthBajjuri07](https://github.com/SumanthBajjuri07)
+Credit: [SumanthBajjuri07](https://github.com/CustodioDevOps)
 Last Edited on: 31/08/2021 format.
 
   
