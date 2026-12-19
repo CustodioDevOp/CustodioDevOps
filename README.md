@@ -5,8 +5,6 @@
   <h1 align="center">¡Hola, qué tal! Soy Custodio 🤙<width="30px"></h1>
 
   https://img.shields.io/badge/Profile%20Visitors-172B4D?style=for-the-badge&logo=Opsgenie&logoColor=white
-  
-  https://img.shields.io/badge/Research_Gate-00CCBB.svg?&style=for-the-badge&logo=ResearchGate&logoColor=white
 
 
 **Enthusiast web developer** 
