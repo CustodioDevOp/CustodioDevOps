@@ -32,11 +32,10 @@
 </details>
 
 <details>
-<summary>Tools</summary>
-<div>
+	<div>
 	<kbd>
-    <kbd>Programming Languages</kbd>
-      <br>
+	<kbd>Programming Languages</kbd>
+	<br>
       <br>
       <img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="cpp" title="C++" /> 
       <img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="js" title="Javascript"/> 
@@ -130,9 +129,6 @@
   </kbd>
      <kbd>
       <kbd>Game Development</kbd>
-      <br>
-      <br>
-      <img width="30px" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/unity/unity-original.svg" alt="unity" title="Unity Engine"/>
     </kbd>
   </p>
 </div>
