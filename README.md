@@ -215,7 +215,7 @@
 
 ## Let's Work on Your Project Together!
 
-If you have any questions about web development, writing mistake-free documentation or AI, feel free to <a href="mailto:kkapgate5@gmail.com">contact me by email</a>, I won't bite, I promise.
+If you have any questions about web development, writing mistake-free documentation or AI, feel free to <a href="raynelcustodiodev@gmail.com">contact me by email</a>, I won't bite, I promise.
 
   </td>
   <td width="50%" valign="top">
@@ -247,7 +247,7 @@ If you have any questions about web development, writing mistake-free documentat
 </div>
 
 ------
-Credit: [10Kartik](https://github.com/10Kartik)
+Credit: [10Kartik](https://github.com/CustodioDevOps)
 
 Last Edited on: 18/01/2024
 
@@ -279,22 +279,13 @@ Me gusta aprender nuevas tecnologías y mantenerme actualizado. También disfrut
 <br>
 
 ## Keep in touch with me 😊
-<a href="https://twitter.com/schleidens_dev">
-<img src="https://img.shields.io/twitter/follow/Schleidens_dev?color=blue&label=follow&logo=twitter&logoColor=white&style=for-the-badge" />
-</a>
-<a href="https://instagram.com/schleidens.dev">
+<a href="https://www.instagram.com/reynell_cxt06">
 <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
 </a>
-<a href="https://linkedin.com/in/alectineschleidens">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="https://facebook.com/elhermano.dejesus">
+<a href="https://www.facebook.com/share/1G13g9N9tB/">
 <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" />
 </a>
-<a href="https://dev.to/schleidens">
-<img src="https://img.shields.io/badge/dev.to-0A0A0A?style=for-the-badge&logo=dev.to&logoColor=white" />
-</a>
-<a href="https://discord.gg/fAuyjtSR">
+<a href="https://discord.gg/blankito_perla">
   <img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white"/>
 </a>
 
