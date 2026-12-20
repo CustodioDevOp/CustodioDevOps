@@ -79,7 +79,7 @@
   ## About me &#128513;
   <p>
   <b>
- Soy Raynell Alc. Custodio, un amante de la tecnología 😍. Me apasiona el desarrollo front-end y trabajo en mis proyectos utilizando Vue/Nuxt, un framework front-end que me gusta mucho.
+ Soy Juan Carlos Alc. Custodio, un amante de la tecnología 😍. Me apasiona el desarrollo front-end y trabajo en mis proyectos utilizando Vue/Nuxt, un framework front-end que me gusta mucho.
 Actualmente estoy aprendiendo React.js y Node.js (¡guau, desarrollo full-stack con JS! 😎).
 Me gusta aprender nuevas tecnologías y mantenerme actualizado. También disfruto contribuyendo a proyectos de código abierto.
 
