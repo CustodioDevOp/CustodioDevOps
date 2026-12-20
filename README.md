@@ -33,7 +33,7 @@
 <br>
 <br>
 
-- 🧑‍🎓Estudiante en [TECHTITUDE (Tech,Spain)] en la que actualmente me estoy formando en desarrollo y ingeniería de software. IG: [Tech University]([http://suez.edu.eg/ar/](https://www.instagram.com/techuniversidad?dmpr=MnQ1Z29jMDk5ejQ3) Actualmente me estoy formando en desarrollo y ingeniería de software.
+- 🧑‍🎓 Estudiante en [TECHTITUDE (Tech,Spain)] en la que actualmente me estoy formando en desarrollo y ingeniería de software. [Tech University]([http://suez.edu.eg/ar/](https://www.instagram.com/techuniversidad?dmpr=MnQ1Z29jMDk5ejQ3)
 - :technologist: Me apasiona utilizar el software como solución para cualquier `problema`.
 - :nerd_face: Siempre `aprendiendo cosas nuevas`.
 <br>
